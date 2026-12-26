@@ -1,4 +1,4 @@
-[gd_scene load_steps=59 format=3 uid="uid://bwatchtower"]
+[gd_scene load_steps=60 format=3 uid="uid://bwatchtower"]
 
 [ext_resource type="Script" path="res://scripts/player.gd" id="1_player"]
 [ext_resource type="Texture2D" path="res://textures/concrete_albedo.png" id="2_ca"]
